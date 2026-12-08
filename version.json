@@ -1,13 +1,13 @@
 {
-  "versionCode": 323,
-  "versionName": "3.0.323",
-  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-323/maatouq.apk",
+  "versionCode": 331,
+  "versionName": "3.0.331",
+  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-331/maatouq.apk",
   "notes": [
     "تاب أذكار جديد: الصباح والمساء والنوم، مع عدّاد ومشاركة.",
     "قسم الحكم: 640 حكمة، وحكمة يومية لو حبيت تفعّلها.",
     "قفل التطبيق برقم سري.",
     "الميزانية: ما تخرش المياه أوضح.",
     "نسخة احتياطية أسبوعية تلقائية.",
-    "إصلاحات مهمة و دقيقه."
+    "عاداتك: الكارت بقى أنضف، والتأشير بقى من الدايره"
   ]
 }
