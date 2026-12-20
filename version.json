@@ -1,6 +1,13 @@
 {
-  "versionCode": 339,
-  "versionName": "3.0.339",
-  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-339/maatouq.apk",
-  "notes": []
+  "versionCode": 341,
+  "versionName": "3.0.341",
+  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-341/maatouq.apk",
+  "notes": [
+    "التحديث بقى ينزل جوه التطبيق بشريط تقدم، من غير متصفح.",
+    "الإشعارات اتظبطت: مفيش تنبيهات مكررة ولا تنبيهات بتضيع.",
+    "الميزانية: أرقام الأقسام والعجز المرحّل بقوا زي الدورة بالظبط.",
+    "تواريخ ادخار الهدف مابقيتش تتحرك لوحدها بين الدورات.",
+    "لو ردّيت «مساءً» على الساعة، الجملة بتتسجّل صح مهما كان بعدها كلام.",
+    "أرقام صفحات الأحزاب اتظبطت، و«العشاء» بقى عنوانه صح."
+  ]
 }
