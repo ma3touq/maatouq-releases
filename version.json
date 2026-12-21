@@ -1,13 +1,13 @@
 {
-  "versionCode": 343,
-  "versionName": "3.0.343",
-  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-343/maatouq.apk",
-  "sha256": "a24e734de83c515ecaef1ae2b7c52ba41af4efd4e30001ebb21cca7714c89dd6",
+  "versionCode": 344,
+  "versionName": "3.0.344",
+  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-344/maatouq.apk",
+  "sha256": "d6e8cfa988f0f65e0337538c9d393a51d0b0874bd7ea6431674b56866c09c794",
   "notes": [
+    "إصلاح: التطبيق كان بيقفل على رسالة «مش مكتمل» بعد التحديث — اتصلح.",
     "إصلاح: التحديث جوه التطبيق بقى ينزّل ويثبت من غير مشاكل.",
     "المبالغ اللي فيها كسور زي 75.5 بقت تتسجل صح.",
     "ينفع تقول «دفعت 300 جنيه كهربا يوم 5» والتاريخ يتسجل صح.",
-    "لو الوقت اللي قلته فات، التطبيق يسألك بدل ما ينقله لبكره لوحده.",
     "حذف هدف بيحذف سحوباته معاه، وحذف دين عليه دفعات بقى مرفوض.",
     "«تم» على إشعار مهمة متقفلة بيقولك إنها متقفلة خلاص."
   ]
