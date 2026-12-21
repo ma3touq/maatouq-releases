@@ -1,8 +1,8 @@
 {
-  "versionCode": 344,
-  "versionName": "3.0.344",
-  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-344/maatouq.apk",
-  "sha256": "d6e8cfa988f0f65e0337538c9d393a51d0b0874bd7ea6431674b56866c09c794",
+  "versionCode": 345,
+  "versionName": "3.0.345",
+  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-345/maatouq.apk",
+  "sha256": "cf0fdb91e29804b44b230c66823390e700457aaf38d19018fd4997ccd159d501",
   "notes": [
     "إصلاح: التطبيق كان بيقفل على رسالة «مش مكتمل» بعد التحديث — اتصلح.",
     "إصلاح: التحديث جوه التطبيق بقى ينزّل ويثبت من غير مشاكل.",
