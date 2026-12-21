@@ -1,11 +1,11 @@
 {
-  "versionCode": 345,
-  "versionName": "3.0.345",
-  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-345/maatouq.apk",
-  "sha256": "cf0fdb91e29804b44b230c66823390e700457aaf38d19018fd4997ccd159d501",
+  "versionCode": 346,
+  "versionName": "3.0.346",
+  "apkUrl": "https://github.com/ma3touq/maatouq-releases/releases/download/build-346/maatouq.apk",
+  "sha256": "4e7f5430956454ec91a72263781020d460de9c10b109092f0395e4c214161f79",
   "notes": [
+    "إصلاح: التحديث جوه التطبيق بقى يثبت فعلًا بدل ما يفشل.",
     "إصلاح: التطبيق كان بيقفل على رسالة «مش مكتمل» بعد التحديث — اتصلح.",
-    "إصلاح: التحديث جوه التطبيق بقى ينزّل ويثبت من غير مشاكل.",
     "المبالغ اللي فيها كسور زي 75.5 بقت تتسجل صح.",
     "ينفع تقول «دفعت 300 جنيه كهربا يوم 5» والتاريخ يتسجل صح.",
     "حذف هدف بيحذف سحوباته معاه، وحذف دين عليه دفعات بقى مرفوض.",
